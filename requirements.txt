@@ -1,6 +1,0 @@
-requests
-matplotlib
-streamlit
-chromadb
-openai
-pypdf
