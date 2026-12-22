@@ -1,18 +1,34 @@
-# Python AI ML Technical Assignment
-Python 3.11 recommended. Install dependencies: `pip install -r requirements.txt`.
+Assignment 1 – Python and database
+Task	                                    Status
+REST API book data retrieval	            Prepared
+SQLite database storage	                  Prepared
+Student average score calculation	        Prepared
+Bar chart visualization	                  Prepared
+CSV data import	                          Tested
+Advanced Python code	                    Prepared
+Advanced SQL code	                        Tested
 
-## Assignment 1
-- `python assignment_1/books_api.py` fetches Open Library data and upserts SQLite records.
-- Start a local sample API with `python -m http.server 8000 --directory assignment_1`, then in another terminal run `python assignment_1/student_scores.py`. Sample mean is 83.33. The provided student data is synthetic because no external student endpoint was supplied.
-- `python assignment_1/csv_to_database.py` imports sample users into SQLite.
-- [Database code](assignment_1/database.sql): relational schema, constraints, CTE and window functions. Run with SQLite CLI: `sqlite3 analytics.db < assignment_1/database.sql`.
-- [Python code example](assignment_3/app.py): document chatbot prototype.
 
-## Assignment 2
-[Written answers](assignment_2/AI_ML_LLM_Answers.md). Confirm self-assessment before submitting.
+Assignment 2 – AI, ML, Deep Learning and LLM
+Suggested self-assessment ratings:
+Technology	                              Rating
+LLM	                                      B
+Deep Learning	                            C
+Artificial Intelligence	                  B
+Machine Learning	                        B
 
-## Assignment 3
-[Project and three-line explanation](assignment_3/README.md).
+Please confirm these ratings reflect your actual coding ability before submitting.
 
-## Validation and publication
-The Python files are syntax checked; CSV and SQL examples are locally tested. Live external API and chatbot integration require network access, dependencies and an API key and have not been verified. Upload this repository to your GitHub account to obtain public links. Do not commit credentials. These are new examples, not verified historical work.
+The assignment also includes detailed answers about LLM chatbot architecture, vector databases, ChromaDB and the RAG approach.
+
+
+Assignment 3 – AI document chatbot
+
+Project name: AI-Powered Document Question Answering System
+
+Technologies: Python, Streamlit, OpenAI API, ChromaDB, RAG and PDF processing.
+
+Why this project is challenging (three lines):
+- Extracting and processing large documents while preserving meaningful context.
+- Implementing vector embeddings and semantic similarity search to retrieve relevant information.
+- Generating accurate, context-aware AI responses while minimizing hallucinations.
